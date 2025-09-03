@@ -45,14 +45,6 @@ Python 3 (core language)
 
 NumPy (for fast numerical calculations)
 
-📝 Sample Output
-
-Customer   Debit    	  Credit   	  Balance    	Interest  		Penalty   		Final Balance  		Avg Monthly Balance 		 Remark
-Suyash     -500       	   3000       	   2500      	 8.33       		 0	      		2508.33         		2916.67              	Good Standing
-Rajesh     -500       	   1300      	   800        	 2.67      		-100       		702.67          		933.33               	Low Balance
-Dinesh     -1000      	   13000      	   12000      	 40.00      		 0          		12040.00       			14000.00             	Good Standing
-Ravish     -600       	   1100       	   500        	 1.67       		-100       		401.67          		583.33             	Low Balance
-Amrish     -500       	   5000       	   4500       	 15.00      		 0          		4515.00         		5250.00             	Good Standing
 
 ⚡ How It Works...
 
@@ -75,9 +67,8 @@ Final Report → Clean table output with aligned columns.
 📖 Learning Outcome
 
 Handling financial data with NumPy arrays.
-
 Applying conditional checks for remarks.
-
 Performing interest calculations & penalties.
+
 
 Building a structured bank statement simulation.
